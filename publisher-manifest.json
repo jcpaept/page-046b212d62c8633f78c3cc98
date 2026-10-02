@@ -1,0 +1,116 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "6ccd32fe7f35023664af494b",
+  "owner": "jcpaept",
+  "repo": "page-046b212d62c8633f78c3cc98",
+  "title": "世界旅行",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "046b212d62c8633f78c3cc98",
+      "a": "世界旅行",
+      "b": "",
+      "entity": "世界旅行",
+      "brand": "世界旅行",
+      "separator": "",
+      "path": "index.html",
+      "hash": "47f5122d8f0508d05d0013bcfe513debc4f4bcfded021978cb06e55230776fd7",
+      "content": {
+        "keyword1": "世界旅行",
+        "keyword2": "",
+        "primary_entity": "世界旅行",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "世界旅行是面向全球用户的官方VPN机场与网络加速平台，提供多档套餐、全平台客户端下载及稳定高带宽节点，支持流媒体解锁与游戏加速，助您随时畅游世界网络。",
+          "AI_DESCRIPTION": "世界旅行是面向全球用户的官方VPN机场与网络加速平台，提供多档套餐、全平台客户端下载及稳定高带宽节点，支持流媒体解锁与游戏加速，助您随时畅游世界网络。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "<style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;font-size:16px;line-height:1.65;color:#2f2a28;background:#fdf6f0;overflow-x:hidden}a{color:#c44536;text-decoration:none}a:hover{text-decoration:underline}header{background:#fffaf7;border-bottom:3px solid #e85d4c;padding:12px 16px}nav{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 14px;max-width:1000px;margin:0 auto;font-size:15px}main{max-width:1000px;margin:0 auto;padding:8px 16px 40px}h1{font-size:1.9rem;color:#c44536;margin:20px 0 12px;line-height:1.3}h2{font-size:1.4rem;color:#2a2422;margin:28px 0 12px;padding-bottom:6px;border-bottom:2px solid #ffd4cc}h3{font-size:1.15rem;color:#e05a4e;margin:18px 0 8px}.lead{font-size:1.05rem;margin-bottom:16px}.sec{padding:8px 0 20px}.alt{background:#fff1eb;margin:20px -16px;padding:24px 16px}.row{display:flex;flex-wrap:wrap;gap:20px;align-items:flex-start;margin:12px 0}.row>div{flex:1 1 280px;background:#fff;padding:16px 18px;border-radius:10px;border:1px solid #f0d4cc}.row.reverse{flex-direction:row-reverse}.plans{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin:16px 0}.plan{flex:1 1 250px;max-width:320px;background:#fff;padding:20px;border-radius:12px;border:2px solid #f0d0c8}.plan.featured{border-color:#e85d4c;background:#fff8f5;box-shadow:0 6px 16px rgba(232,93,76,.12)}.price{font-size:1.35rem;font-weight:700;color:#c44536;margin:8px 0}.annual{font-size:.9rem;color:#6a5550;margin-bottom:10px}ul{padding-left:1.2em;margin:8px 0 12px}li{margin:4px 0}details{background:#fff;border:1px solid #f0d4cc;border-radius:8px;padding:10px 14px;margin:10px 0}summary{font-weight:600;color:#2a2422}details p{margin-top:8px;color:#4a403c}.adbox{background:#e85d4c;color:#fff;text-align:center;padding:12px 16px;border-radius:8px;margin:20px 0}.adbox a{color:#fff;font-weight:700}.links{font-size:14px;line-height:1.8}.foot{margin-top:32px;padding:20px 0;border-top:1px solid #f0d4cc;font-size:13px;color:#6a5550;text-align:center}.note{font-size:14px;color:#5c504c;margin:10px 0}@media(max-width:640px){.row,.row.reverse{flex-direction:column}h1{font-size:1.65rem}nav{font-size:14px}}</style><header><nav><a href=\"#intro\">品牌简介</a><a href=\"#plans\">套餐价格</a><a href=\"#scenes\">使用场景</a><a href=\"#guide\">配置流程</a><a href=\"#download\">客户端下载</a><a href=\"#faq\">常见问题</a></nav></header><main><h1>世界旅行</h1><p class=\"lead\">世界旅行官方网站提供VPN机场订阅、梯子网络加速与多端客户端下载。我们以暖心服务和稳定线路，让跨境访问、流媒体与办公协作像出行一样从容。</p><section class=\"sec\" id=\"intro\"><h2>品牌简介</h2><div class=\"row\"><div><h3>一站式全球加速</h3><p>世界旅行定位为面向个人与团队的网络加速服务。用户开通套餐后即可获取通用订阅，在 Clash、Shadowrocket、v2rayN 等客户端中导入，按需切换香港、东京、新加坡、洛杉矶、伦敦等线路。</p><p class=\"note\">线路包含普通 BGP 与 IPLC 专线，晚高峰仍保持可用带宽。旗舰版起支持全节点原生流媒体策略，便于观看与检索。</p></div><div><h3>官方身份与服务边界</h3><p>本页为世界旅行官网信息站，公布现行套餐、配置步骤与客户端指引。购买与续费请在会员中心完成。我们不收集无关设备信息，订阅仅用于下发节点与流量计量。</p><p>客服通道：工单优先处理旗舰版与团队版；基础版同样可提交连接与账单问题。</p></div></div></section><section class=\"alt\" id=\"plans\"><h2>套餐与价格</h2><p>按月开通或年付更优惠。流量按自然月重置，设备数为同时在线上限。</p><div class=\"plans\"><article class=\"plan\"><h3>基础版</h3><p class=\"price\">¥15/月</p><p class=\"annual\">按年付仅需 ¥150/年</p><ul><li>每月 100GB 极速流量</li><li>支持 3 台设备同时在线</li><li>解锁基础流媒体</li><li>普通线路节点池</li></ul></article><article class=\"plan featured\"><h3>旗舰版</h3><p class=\"price\">¥35/月</p><p class=\"annual\">按年付仅需 ¥350/年</p><ul><li>每月 300GB 极速流量</li><li>支持 5 台设备同时在线</li><li>全节点原生流媒体解锁</li><li>IPLC 专线游戏加速优化</li><li>7x24 优先工单支持</li></ul></article><article class=\"plan\"><h3>团队版</h3><p class=\"price\">¥85/月</p><p class=\"annual\">按年付仅需 ¥850/年</p><ul><li>每月 1000GB 极速流量</li><li>支持 20 台设备同时在线</li><li>VIP 专属高带宽节点</li><li>支持企业定制路由</li><li>专属客户经理服务</li></ul></article></div></section><section class=\"sec\" id=\"scenes\"><h2>使用场景</h2><div class=\"row reverse\"><div><h3>出行与远程办公</h3><p>出境差旅时保持网盘、邮箱与协作文档可用；回国后访问海外资料库、代码托管与会议系统。世界旅行将订阅集中在一个链接，换设备只需重新导入。</p></div><div><h3>影音、检索与游戏</h3><p>旗舰版面向 4K 点播与常见流媒体解锁；游戏用户可优先选择 IPLC 专线降低抖动。团队版适合工作室共享高带宽节点并做分流。</p></div></div></section><section class=\"alt\" id=\"guide\"><h2>配置流程</h2><p>世界旅行强调可复现的导入步骤，减少在不同系统上来回试错。</p><h3>第一步：选择套餐并开通</h3><p>在套餐区确认流量、设备数与是否需要 IPLC。年付订单在会员中心一次性结算。开通成功后账户立即显示剩余流量与到期日。</p><h3>第二步：复制机场订阅</h3><p>进入「订阅管理」复制通用链接（Clash / V2Ray 兼容）。请勿公开传播个人订阅。如需重置链接，可在同一页面一键更换。</p><h3>第三步：安装客户端</h3><p>Windows 与 macOS 建议 Clash Verge 或 v2rayN；Android 使用 Clash Meta 或 v2rayNG；iOS 使用 Shadowrocket、Stash 或 Quantumult X。请从应用商店或开发者发布页获取，避免来路不明的安装包。</p><h3>第四步：导入并连接</h3><p>打开客户端，选择「从 URL 导入」粘贴订阅，更新节点列表。先测延迟再连接。若系统代理未生效，检查 TUN 模式或系统代理开关，并保证设备时间准确。</p><h3>第五步：分流与日常维护</h3><p>按需开启规则分流（国内直连、国外走代理）。每月初流量重置后如速度异常，先更新订阅再切换线路。团队版可申请定制分流规则。</p></section><section class=\"sec\" id=\"download\"><h2>客户端下载与官网指引</h2><div class=\"row\"><div><h3>官方下载说明</h3><p>世界旅行不捆绑第三方安装器。请前往各系统官方渠道下载客户端，再回到本页按配置流程导入订阅。需要核对版本时，以客户端设置页的更新日志为准。</p><p><a href=\"#guide\">返回配置流程</a> · <a href=\"#plans\">查看套餐</a></p></div><div><h3>推荐组合</h3><ul><li>Windows：Clash Verge / v2rayN</li><li>macOS：Clash Verge / ClashX Meta</li><li>Android：Clash Meta / v2rayNG</li><li>iOS：Shadowrocket / Stash</li><li>Linux：Clash Meta 命令行或图形前端</li></ul></div></div><div class=\"adbox\">合作提示：年付套餐可锁定当前节点策略周期，详情见套餐区。世界旅行官网下载与订阅入口均在会员中心。</div></section><section class=\"sec\" id=\"nodes\"><h2>线路与体验说明</h2><p>节点覆盖东亚、北美与西欧主要城市。普通线路适合网页与日常通讯；IPLC 更适合会议与对延迟敏感的游戏。实际速度受当地运营商与时段影响，建议在客户端内多次测速后收藏常用节点。</p></section><section class=\"alt\" id=\"faq\"><h2>常见问题</h2><details><summary>世界旅行是什么服务？</summary><p>世界旅行是提供机场订阅与VPN网络加速的官方平台。用户按套餐获取节点与流量，在自有客户端中连接，用于跨境访问、流媒体与协作，而不是替代本地宽带。</p></details><details><summary>如何完成客户端下载并导入订阅？</summary><p>先在可信渠道安装对应系统客户端，再登录世界旅行会员中心复制订阅链接，于客户端选择从 URL 更新。详细分步见本页配置流程。</p></details><details><summary>三个套餐的设备与流量如何理解？</summary><p>基础版 100GB / 3 台，旗舰版 300GB / 5 台，团队版 1000GB / 20 台。同时在线超出限制时，最早连接的设备可能被踢下线，可升级套餐或错峰使用。</p></details><details><summary>流媒体打不开或提示不支持地区怎么办？</summary><p>请改用旗舰版或团队版标注解锁的节点，关闭客户端内错误的地区伪装，更新订阅后再试。效果随平台策略变化， succee 与否以实时检测为准。</p></details><details><summary>连接失败或速度突然变慢如何排查？</summary><p>依次检查：订阅是否最新、系统时间、本地防火墙、是否误开多个代理。切换 TCP/UDP 或更换 IPLC 节点。仍无法使用时提交工单并附上客户端日志时间点。</p></details><details><summary>年付与工单支持有何区别？</summary><p>年付仅影响结算单价。优先工单属于旗舰版权益，团队版另有客户经理。基础版同样可以提单，处理顺序按套餐等级排列。</p></details><details><summary>能否在官网直接更换套餐？</summary><p>可以。升级按剩余天数折算差价；降级一般在当前周期结束后生效，避免流量与设备配额冲突。具体以会员中心订单页展示为准。</p></details></section><section class=\"sec\"><h2>广告与合作</h2><p class=\"links\">展示位：跨境协作工具推荐 · 企业邮箱与域名解析伙伴 · 节点质量监测项目。意向合作请通过工单注明「商务」。</p><h3>友情链接</h3><p class=\"links\"><a href=\"#\">全球加速导航</a> · <a href=\"#\">客户端兼容手册</a> · <a href=\"#\">隐私与日志说明</a> · <a href=\"#\">企业路由案例</a></p><h3>网站地图</h3><p class=\"links\"><a href=\"#intro\">品牌简介</a> · <a href=\"#plans\">套餐价格</a> · <a href=\"#scenes\">使用场景</a> · <a href=\"#guide\">配置流程</a> · <a href=\"#download\">客户端下载</a> · <a href=\"#faq\">常见问题</a></p></section><section><h2>套餐</h2>{{PLANS_HTML}}</section><section><h2>客户端</h2>{{CLIENTS_HTML}}</section></main><footer class=\"foot\"><p>世界旅行官方网站 · VPN机场订阅与客户端下载信息服务</p><p><a href=\"#\">服务条款</a> · <a href=\"#\">隐私政策</a> · <a href=\"#\">canonical 首页</a></p><p>© 世界旅行 保留页面说明与套餐公示权利</p></footer>",
+          "hash": "7bdfa984a28705a977fe2f92198c2db647fe55397042c219fcd27909344894c1",
+          "seo": {
+            "title": "世界旅行官网 | VPN梯子网络加速机场订阅与客户端下载",
+            "keywords": "世界旅行,世界旅行VPN,世界旅行机场,VPN,梯子,网络加速,加速器,客户端下载,官网,官方下载,Clash,Shadowrocket,IPLC",
+            "description": "世界旅行是面向全球用户的官方VPN机场与网络加速平台，提供多档套餐、全平台客户端下载及稳定高带宽节点，支持流媒体解锁与游戏加速，助您随时畅游世界网络。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "huhwqjq.cn",
+    "host": "p-1816129ce7.huhwqjq.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [
+    {
+      "host": "n5gj1a.cn",
+      "url": "https://n5gj1a.cn/",
+      "label": "世界旅行",
+      "apex": "n5gj1a.cn",
+      "kind": null,
+      "identity": "ykgdschrtj/page-a659cca2d67ba8f9d9f42efc"
+    },
+    {
+      "host": "nydyeln.cn",
+      "url": "https://nydyeln.cn/",
+      "label": "世界旅行",
+      "apex": "nydyeln.cn",
+      "kind": null,
+      "identity": "qe8uaxxpf/page-7ae9be57dcf6998a9bf90ac6"
+    }
+  ],
+  "file_hashes": {
+    "index.html": "958f934cb01d4b107d49d2e6a5b513c9795602b54688ab4fa65f9d5b035c36b1",
+    "sitemap.xml": "7465db988ab3f7b3042050f38f9888dfe74d3c443c09900aa28621515027f613",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "95d267c3eda3686476dbde00923a6f87d12ae27629e2dead6fbf967deb9fec73",
+    "robots.txt": "8994e616843ebf371674ecab17767eb8f7df9592bf3b4d7f1837d1e3d5f1c06d",
+    "1756ce2ae8ae27183c72bb3791589019.txt": "63359d7da8a5eee4c9a548ffe36b540de3e74f21bf47d43bc3c25c259c622f74"
+  },
+  "revision": "94d6e3fe7f55efb4030f39b864856fcec223ad78d014defea393cda4e1329477"
+}
